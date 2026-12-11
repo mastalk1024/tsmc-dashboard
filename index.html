@@ -469,6 +469,23 @@
   <div class="disc">
     最近一次（已除息）：台積電 9/16 配 7 元、10/8 發放；00918 9/18 配 1.75 元、10/15 發放；00919 9/16 配 1.1 元、10/15 發放。下次三檔皆約 12 月除息（官方待公告，先以預估日期帶入）。此為資訊整理、非投資建議。
   </div>
+
+    <div class="phase" style="color:var(--red)"><span class="pnum" style="background:var(--red);color:#2a1313">◆</span> 股票質押維持率試算（借款的風險評估）</div>
+    <div class="fugrid-in">
+      <div class="field"><div class="flabel">質押股數</div><input type="number" class="fnum" id="plShares" value="1420"></div>
+      <div class="field"><div class="flabel">股價（可改）</div><input type="number" class="fnum" id="plPx" value="2000"></div>
+      <div class="field"><div class="flabel">借款成數 %</div><input type="number" class="fnum" id="plLtv" value="60"></div>
+    </div>
+    <div class="fugrid-in">
+      <div class="field"><div class="flabel">年利率 %</div><input type="number" class="fnum" id="plRate" value="4"></div>
+      <div class="field"><div class="flabel">追繳維持率 %</div><input type="number" class="fnum" id="plCall" value="130"></div>
+      <div class="field"><div class="flabel">斷頭維持率 %</div><input type="number" class="fnum" id="plCut" value="120"></div>
+    </div>
+    <div class="chartwrap" style="padding:14px 16px">
+      <div class="scenwrap"><table class="scen" id="pltable"></table></div>
+      <div class="fhint" id="pl_hint"></div>
+    </div>
+    <div class="disc">維持率＝擔保品市值 ÷ 借款金額 ×100%，隨股價即時變動。追繳線＝收到補錢通知；斷頭線＝未補足券商強制賣股。<b>各家券商/銀行規定不同，請以往來機構為準。</b>槓桿會放大虧損、借滿成數在急跌時最易被斷頭——以目前高度集中台積電的部位，加質押會讓風險更集中。非投資建議。</div>
   </div>
   <div class="tabpanel" id="panel4">
   <!-- FUNDAMENTALS -->
@@ -671,6 +688,7 @@ function render(){
 
   // ----- buy tracker -----
   renderBuys();
+  renderPledge();
   renderDividends();
   renderTsmcTier();
   renderVolChart();
@@ -788,6 +806,27 @@ function render(){
 }
 
 function avgCost(arr){let sh=0,c=0;arr.forEach(x=>{sh+=x.sh;c+=x.p*x.sh+(x.fee||0)});return{sh,c,avg:sh>0?c/sh:0}}
+function renderPledge(){
+  const el=document.getElementById("pltable"); if(!el) return;
+  const g=id=>parseFloat((document.getElementById(id)||{}).value);
+  const sh=g("plShares"), px=g("plPx"), ltv=g("plLtv")/100, rate=g("plRate")/100, mc=g("plCall")/100, mk=g("plCut")/100;
+  if(!(sh>0&&px>0&&ltv>0)){el.innerHTML="";return;}
+  const V=sh*px, L=V*ltv, yrI=L*rate, moI=yrI/12;
+  const maint=V/L, pxCall=L*mc/sh, pxCut=L*mk/sh;
+  const dCall=(px-pxCall)/px*100, dCut=(px-pxCut)/px*100, equity=V-L;
+  const f=n=>"$"+Math.round(n).toLocaleString();
+  let h="<tr><th>項目</th><th>數值</th></tr>";
+  h+="<tr><td>擔保品市值</td><td>"+f(V)+"</td></tr>";
+  h+="<tr><td>借款金額（"+(ltv*100).toFixed(0)+"成）</td><td>"+f(L)+"</td></tr>";
+  h+="<tr><td>年利息 / 月利息</td><td>"+f(yrI)+" / "+f(moI)+"</td></tr>";
+  h+="<tr><td>目前維持率</td><td><span class='"+(maint>=mc?"up":"dn")+"'>"+(maint*100).toFixed(0)+"%</span></td></tr>";
+  h+="<tr><td>追繳價（維持率"+(mc*100).toFixed(0)+"%）</td><td><span class='dn'>"+pxCall.toFixed(0)+"</span>　距今 "+dCall.toFixed(0)+"%</td></tr>";
+  h+="<tr><td>斷頭價（維持率"+(mk*100).toFixed(0)+"%）</td><td><span class='dn'>"+pxCut.toFixed(0)+"</span>　距今 "+dCut.toFixed(0)+"%</td></tr>";
+  h+="<tr><td>自有權益（市值−借款）</td><td>"+f(equity)+"</td></tr>";
+  el.innerHTML=h;
+  const hh=document.getElementById("pl_hint");
+  if(hh)hh.textContent="股價跌到 "+pxCall.toFixed(0)+"（約 "+Math.abs(dCall).toFixed(0)+"% 回檔）觸發追繳；跌到 "+pxCut.toFixed(0)+"（約 "+Math.abs(dCut).toFixed(0)+"%）未補錢會被斷頭。建議別借滿、並備妥追繳準備金。";
+}
 function renderBuys(){
   [["18",state.buys18],["19",state.buys19]].forEach(([k,arr])=>{
     const r=avgCost(arr);
@@ -1039,6 +1078,15 @@ loadAuto();
   };
 })();
 
+
+(function(){
+  const px=document.getElementById("plPx");
+  if(px && window.state && state.close) px.value=state.close;
+  ["plShares","plPx","plLtv","plRate","plCall","plCut"].forEach(id=>{
+    const e=document.getElementById(id); if(e) e.addEventListener("input",renderPledge);
+  });
+  if(typeof renderPledge==="function") renderPledge();
+})();
 </script>
 </body>
 </html>
