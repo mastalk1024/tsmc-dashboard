@@ -924,7 +924,7 @@ function renderTsmcTier(){
 function drawMktCombo(elId,rows){
   const el=document.getElementById(elId); if(!el) return;
   if(!rows||!rows.length){el.innerHTML='<text x="380" y="125" fill="#7E92A3" font-size="12" text-anchor="middle">排程更新後顯示大盤成交</text>';return;}
-  const W=760,H=250,pl=52,pr=52,pt=22,pb=26,iw=W-pl-pr,ih=H-pt-pb;
+  const W=760,H=250,pl=52,pr=52,pt=58,pb=26,iw=W-pl-pr,ih=H-pt-pb;
   const n=rows.length;
   const maxA=Math.max.apply(null,rows.map(r=>r.amt))||1;
   const maxL=Math.max.apply(null,rows.map(r=>r.lot))||1;
@@ -948,7 +948,7 @@ function drawMktCombo(elId,rows){
   g+='<path d="'+dA2+'" fill="none" stroke="#C98BC9" stroke-width="2"/>';
   rows.forEach((r,i)=>{
     g+='<circle cx="'+sx(i).toFixed(1)+'" cy="'+syA(r.amt).toFixed(1)+'" r="2.2" fill="#C98BC9"/>';
-    g+='<text x="'+sx(i).toFixed(1)+'" y="'+(syA(r.amt)-6).toFixed(1)+'" fill="#C98BC9" font-size="9" text-anchor="middle">'+Math.round(r.amt).toLocaleString()+'</text>';
+    {const lx=sx(i).toFixed(1),ly=(syA(r.amt)-8).toFixed(1);g+='<text x="'+lx+'" y="'+ly+'" fill="#C98BC9" font-size="9" text-anchor="start" transform="rotate(-90 '+lx+' '+ly+')">'+Math.round(r.amt).toLocaleString()+'</text>';}
   });
   el.innerHTML=g;
 }
