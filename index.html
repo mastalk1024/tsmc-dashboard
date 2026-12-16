@@ -208,6 +208,7 @@
     <button class="tab" data-p="4">基本面</button>
   </div>
   <div class="tabpanel active" id="panel5">
+    <div id="pl_top" style="border-radius:14px;padding:14px 16px;margin-bottom:14px;border:1px solid var(--line)"></div>
     <div class="eyebrow" style="color:var(--green)">今日操作建議</div>
     <h1 style="font-size:22px">依昨收，今天跌到這些價位就分批買</h1>
     <div class="chartwrap" style="padding:14px 16px">
@@ -815,7 +816,8 @@ function renderPledge(){
   const g=id=>parseFloat((document.getElementById(id)||{}).value);
   const sh=g("plShares"), px=g("plPx"), L=g("plLoan"), rate=g("plRate")/100, mc=g("plCall")/100, mk=g("plCut")/100, safe=g("plSafe")/100;
   const st=document.getElementById("pl_status");
-  if(!(sh>0&&px>0&&L>0)){el.innerHTML="";if(st)st.innerHTML="";return;}
+  const topEl0=document.getElementById("pl_top");
+  if(!(sh>0&&px>0&&L>0)){el.innerHTML="";if(st)st.innerHTML="";if(topEl0)topEl0.innerHTML="";return;}
   const V=sh*px, maint=V/L, yrI=L*rate, moI=yrI/12, equity=V-L;
   const pxSafe=L*safe/sh, pxCall=L*mc/sh, pxCut=L*mk/sh;
   const dSafe=(px-pxSafe)/px*100, dCall=(px-pxCall)/px*100, dCut=(px-pxCut)/px*100;
@@ -835,6 +837,8 @@ function renderPledge(){
     "<div style='font-size:12px;color:var(--muted)'>今日股價 "+px+"（昨收）｜目前維持率</div>"+
     "<div style='font-family:Georgia,serif;font-size:30px;font-weight:700;color:"+col+";margin:4px 0'>"+(maint*100).toFixed(0)+"%　<span style='font-size:16px'>"+lbl+"</span></div>"+
     "<div style='font-size:12.5px;color:#c9d4de'>安全區：股價 ≥ <b style='color:var(--green)'>"+pxSafe.toFixed(0)+"</b>（維持率"+(safe*100).toFixed(0)+"%）｜ 追繳：<b style='color:var(--gold)'>"+pxCall.toFixed(0)+"</b> ｜ 斷頭：<b style='color:var(--red)'>"+pxCut.toFixed(0)+"</b></div>";}
+  const topEl=document.getElementById("pl_top");
+  if(topEl){topEl.style.background=bg;topEl.style.borderColor=col;topEl.innerHTML="<div style='display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px'>"+"<div><div style='font-size:11.5px;color:var(--muted)'>質押健檢 · 今日股價 "+px+"（昨收）</div>"+"<div style='font-family:Georgia,serif;font-size:28px;font-weight:700;color:"+col+";margin-top:2px'>"+(maint*100).toFixed(0)+"% <span style='font-size:15px'>"+lbl+"</span></div></div>"+"<div style='text-align:right'><div style='font-size:11.5px;color:var(--muted)'>利息（借款 "+f(L)+"）</div>"+"<div style='font-size:20px;font-weight:700;color:#e9d9a8'>月 "+f(moI)+"</div>"+"<div style='font-size:12px;color:var(--muted)'>年 "+f(yrI)+"</div></div></div>"+"<div style='font-size:12px;color:#c9d4de;margin-top:8px;border-top:1px solid var(--line);padding-top:8px'>安全線 <b style='color:var(--green)'>"+pxSafe.toFixed(0)+"</b>｜追繳 <b style='color:var(--gold)'>"+pxCall.toFixed(0)+"</b>｜斷頭 <b style='color:var(--red)'>"+pxCut.toFixed(0)+"</b>　·　動態預備金 <b>"+f(reserveSafe)+"</b></div>";}
   let h="<tr><th>項目</th><th>數值</th></tr>";
   h+="<tr><td>擔保品市值（今日）</td><td>"+f(V)+"</td></tr>";
   h+="<tr><td>借款金額</td><td>"+f(L)+"</td></tr>";
