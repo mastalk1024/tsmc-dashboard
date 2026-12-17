@@ -571,6 +571,10 @@
   <div class="chartwrap" style="padding:14px 16px"><table class="futable" id="e919_hold"></table><div class="fhint">金融為主（涵蓋五大壽險金控）＋電子，權重隨每年 5 月、12 月換股變動。</div></div>
   <div class="phase g"><span class="pnum g">✎</span> 近期配息（參考）</div>
   <div class="chartwrap" style="padding:14px 16px"><table class="futable" id="e919_div"></table></div>
+  <div class="phase g"><span class="pnum g">％</span> 年度殖利率（近四季配息 ÷ 現價，隨股價變動）</div>
+  <div id="e919_yield" class="chartwrap" style="padding:14px 16px"></div>
+  <div class="phase g"><span class="pnum g">↗</span> 年化報酬率（含息，截至 2026/11）</div>
+  <div id="e919_ret" class="chartwrap" style="padding:14px 16px"></div>
   <div class="phase g"><span class="pnum g">▣</span> 相關新聞（每日更新，當天顯示、更早的可展開）</div>
   <div id="e919_news" class="chartwrap" style="padding:8px 14px"></div>
   </div>
@@ -589,6 +593,10 @@
   <div class="chartwrap" style="padding:14px 16px"><table class="futable" id="e918_hold"></table><div class="fhint">金融奠基＋AI電子衝鋒，指數每年定期審核換股，約每季評價配息。</div></div>
   <div class="phase g"><span class="pnum g">✎</span> 近期配息（參考）</div>
   <div class="chartwrap" style="padding:14px 16px"><table class="futable" id="e918_div"></table></div>
+  <div class="phase g"><span class="pnum g">％</span> 年度殖利率（近四季配息 ÷ 現價，隨股價變動）</div>
+  <div id="e918_yield" class="chartwrap" style="padding:14px 16px"></div>
+  <div class="phase g"><span class="pnum g">↗</span> 年化報酬率（含息，截至 2026/11）</div>
+  <div id="e918_ret" class="chartwrap" style="padding:14px 16px"></div>
   <div class="phase g"><span class="pnum g">▣</span> 相關新聞（每日更新，當天顯示、更早的可展開）</div>
   <div id="e918_news" class="chartwrap" style="padding:8px 14px"></div>
   </div>
@@ -1127,10 +1135,12 @@ document.getElementById("setbtn").onclick=()=>{const r=state.want*12/state.yield
 const ETF={
  "919":{name:"00919 群益台灣精選高息",idx:"臺灣指數公司特選臺灣上市上櫃精選高息指數",co:"群益投信",freq:"季配（除息月約 3/6/9/12）",pxKey:"base19",
    hold:[["富邦金","2881",15.99],["國泰金","2882",12.97],["中信金","2891",11.47],["廣達","2382",9.52],["台新新光金","2887",8.40],["華碩","2357",5.70],["凱基金","2883",5.18],["長榮","2603",4.53],["瑞昱","2379",3.01],["聯詠","3034",2.85]],
-   divs:[["2026/09/16",1.10],["2026/06/16",1.00],["2026/03/17",0.78],["2025/12/16",0.54]]},
+   divs:[["2026/12/16",1.25],["2026/09/16",1.10],["2026/06/16",1.00],["2026/03/17",0.78]],
+   ret:{y1:64.62,y3:28.42,all:32.1}},
  "918":{name:"00918 大華優利高填息30",idx:"臺灣指數公司特選臺灣優選股利高填息30指數",co:"大華銀投信",freq:"季配（評價月 2/5/8/11）",pxKey:"base18",
    hold:[["台新新光金","2887",7.76],["長榮","2603",6.96],["華碩","2357",6.86],["玉山金","2884",6.41],["中信金","2891",6.28],["兆豐金","2886",5.39],["長榮航","2618",5.00],["緯穎","6669",4.95],["永豐金","2890",4.78],["第一金","2892",4.77]],
-   divs:[["2026/09/18",1.75],["2026/06/18",1.26],["2026/03/19",0.62],["2025/12/18",0.565]]}
+   divs:[["2026/12/18",1.55],["2026/09/18",1.75],["2026/06/18",1.26],["2026/03/19",0.62]],
+   ret:{y1:68.75,y3:33.08,all:35.86}}
 };
 function newsEsc(x){return (x||"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;"}[c]));}
 function renderPrem(k){
@@ -1171,9 +1181,20 @@ function renderFund(){
       h+="<tr><td></td><td style='text-align:left;color:var(--muted)'>前十大合計</td><td></td><td style='color:var(--gold)'>"+tot.toFixed(1)+"%</td></tr>";
       ht.innerHTML=h;}
     const dt=document.getElementById("e"+k+"_div");
+    const ttm=c.divs.reduce((a,r)=>a+r[1],0);
     if(dt){let h="<tr><th>除息日</th><th>每單位配息</th></tr>";
       c.divs.forEach(r=>{h+="<tr><td style='text-align:left'>"+r[0]+"</td><td>"+r[1].toFixed(3).replace(/0$/,"")+"</td></tr>";});
+      h+="<tr><td style='text-align:left;color:var(--muted)'>近四季合計</td><td style='color:var(--gold)'>"+ttm.toFixed(2)+"</td></tr>";
       dt.innerHTML=h;}
+    const yEl=document.getElementById("e"+k+"_yield"), pr=state[c.pxKey];
+    if(yEl){ if(pr>0){const y=ttm/pr*100;
+        yEl.innerHTML="<div style='font-family:Georgia,serif;font-size:26px;font-weight:700;color:var(--gold)'>"+y.toFixed(1)+"%</div>"+
+          "<div style='font-size:12px;color:var(--muted);margin-top:2px'>近四季配息合計 "+ttm.toFixed(2)+" 元 ÷ 現價 "+pr+" 元</div>";
+      } else yEl.innerHTML="<span style='color:var(--muted);font-size:13px'>待現價更新</span>"; }
+    const rEl=document.getElementById("e"+k+"_ret");
+    if(rEl && c.ret){rEl.innerHTML="<table class='futable'><tr><th>近 1 年</th><th>近 3 年</th><th>成立以來</th></tr>"+
+      "<tr><td style='text-align:left;color:var(--green)'>"+c.ret.y1.toFixed(1)+"%</td><td>"+c.ret.y3.toFixed(1)+"%</td><td>"+c.ret.all.toFixed(1)+"%</td></tr></table>"+
+      "<div class='fhint'>含息報酬年化值，資料截至 2026/11，過去績效不代表未來。</div>";}
     renderNews(k,"e"+k+"_news");
   });
   renderNews("tsmc","etsmc_news");
