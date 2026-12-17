@@ -1114,15 +1114,15 @@ loadAuto();
 
 (function(){
   const PLK=["plShares","plLoan","plRate","plCall","plCut","plSafe"]; // plPx 不存，永遠帶昨收
-  if(window.state){ if(!state.pledge) state.pledge={};
+  if(state){ if(!state.pledge) state.pledge={};
     PLK.forEach(id=>{const e=document.getElementById(id); if(e && state.pledge[id]!=null && state.pledge[id]!=="") e.value=state.pledge[id];});
   }
   const px=document.getElementById("plPx");
-  if(px && window.state && state.close) px.value=state.close;
+  if(px && state && state.close) px.value=state.close;
   ["plShares","plPx","plLoan","plRate","plCall","plCut","plSafe"].forEach(id=>{
     const e=document.getElementById(id); if(!e) return;
     e.addEventListener("input",()=>{
-      if(window.state){ if(!state.pledge) state.pledge={}; PLK.forEach(k=>{const el=document.getElementById(k); if(el) state.pledge[k]=el.value;}); persistAll(); }
+      if(state){ if(!state.pledge) state.pledge={}; PLK.forEach(k=>{const el=document.getElementById(k); if(el) state.pledge[k]=el.value;}); persistAll(); }
       renderPledge();
     });
   });
@@ -1130,7 +1130,7 @@ loadAuto();
 })();
 (function(){
   const PLK=["plShares","plLoan","plRate","plCall","plCut","plSafe"];
-  function saveNow(){ if(!window.state) return; if(!state.pledge) state.pledge={};
+  function saveNow(){ if(!state) return; if(!state.pledge) state.pledge={};
     PLK.forEach(k=>{const el=document.getElementById(k); if(el) state.pledge[k]=el.value;});
     if(typeof persistAll==="function") persistAll(); }
   const sb=document.getElementById("plSave"), msg=document.getElementById("plSaved");
