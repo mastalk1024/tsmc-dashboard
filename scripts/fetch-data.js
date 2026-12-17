@@ -32,6 +32,20 @@ async function volHist(symbol, range = "2mo") {
 }
 
 // 取最近 n 個交易日的日漲跌 %
+async function news(sym) {
+  const url = `https://query1.finance.yahoo.com/v1/finance/search?q=${encodeURIComponent(sym)}&newsCount=12&quotesCount=0&lang=zh-TW&region=TW`;
+  const r = await fetch(url, { headers: { "User-Agent": "Mozilla/5.0 (compatible; tsmc-dashboard/1.0)" } });
+  if (!r.ok) throw new Error("news HTTP " + r.status);
+  const j = await r.json();
+  return (j.news || []).map((n) => ({
+    t: n.title,
+    l: n.link,
+    p: n.publisher || "",
+    d: new Date((n.providerPublishTime || 0) * 1000).toLocaleDateString("en-CA", { timeZone: "Asia/Taipei" }),
+    ts: n.providerPublishTime || 0,
+  })).filter((x) => x.t && x.l);
+}
+
 function pctSeries(closes, n = 3) {
   const out = [];
   const start = Math.max(1, closes.length - n);
@@ -189,6 +203,26 @@ function buildNote(d) {
     data.mktTurnover = trimmed;
     data.mktSeries = keys.map((d) => ({ d, amt: mkt[d].amt, lot: mkt[d].lot }));
   } catch (e) { data.mktTurnoverError = String(e); }
+
+  // 三檔每日相關新聞（Yahoo Finance），累積保存、依連結去重、每檔留最新 40 則
+  try {
+    let nf = {};
+    if (fs.existsSync("data.json")) {
+      const prev = JSON.parse(fs.readFileSync("data.json", "utf8"));
+      if (prev.newsFeed) nf = prev.newsFeed;
+    }
+    for (const [k, sym] of [["tsmc", "2330.TW"], ["e18", "00918.TW"], ["e19", "00919.TW"]]) {
+      const key = k === "e18" ? "918" : k === "e19" ? "919" : "tsmc";
+      try {
+        const fresh = await news(sym);
+        const byLink = {};
+        (nf[key] || []).forEach((x) => (byLink[x.l] = x));
+        fresh.forEach((x) => (byLink[x.l] = x));
+        nf[key] = Object.values(byLink).sort((a, b) => (b.ts || 0) - (a.ts || 0)).slice(0, 40);
+      } catch (e) {}
+    }
+    data.newsFeed = nf;
+  } catch (e) { data.newsFeedError = String(e); }
 
   const gotSomething = data.tsmc || data.twii || data.dow || data.sp || data.nas || data.sox;
   if (!gotSomething && fs.existsSync("data.json")) {

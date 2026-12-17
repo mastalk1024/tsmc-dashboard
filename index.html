@@ -11,6 +11,17 @@
   .wrap{max-width:960px;margin:0 auto;padding:28px 18px 48px}
   .tabs{position:sticky;top:0;z-index:20;display:flex;gap:2px;margin:0 -18px 22px;padding:8px 18px 0;background:var(--ink);border-bottom:1px solid var(--line);overflow-x:auto;-webkit-overflow-scrolling:touch}
   .tab{white-space:nowrap;background:transparent;border:none;border-bottom:2px solid transparent;color:var(--muted);font:inherit;font-size:14px;font-weight:600;padding:10px 15px;cursor:pointer;margin-bottom:-1px}
+  .subtabs{display:flex;gap:6px;flex-wrap:wrap;margin:4px 0 18px;border-bottom:1px solid var(--line)}
+  .subtab{background:transparent;border:none;border-bottom:2px solid transparent;color:var(--muted);font:inherit;font-size:13.5px;font-weight:700;padding:9px 13px;cursor:pointer;margin-bottom:-1px}
+  .subtab.active{color:var(--gold);border-bottom-color:var(--gold)}
+  .fsub{display:none}
+  .fsub.active{display:block}
+  .newsitem{padding:9px 2px;border-bottom:1px solid var(--line)}
+  .newsitem a{color:#cbd8e4;text-decoration:none;font-size:13px}
+  .newsitem a:hover{color:var(--gold)}
+  .newsmeta{font-size:11px;color:var(--muted);margin-top:2px}
+  details.newsold{margin-top:8px}
+  details.newsold>summary{cursor:pointer;color:var(--gold);font-size:12.5px;padding:6px 2px}
   .tab:hover{color:var(--text)}
   .tab.active{color:var(--teal);border-bottom-color:var(--teal)}
   .tabpanel{display:none}
@@ -498,6 +509,12 @@
     <div class="disc">維持率＝擔保品市值 ÷ 借款金額 ×100%，隨股價即時變動。追繳線＝收到補錢通知；斷頭線＝未補足券商強制賣股。<b>各家券商/銀行規定不同，請以往來機構為準。</b>槓桿會放大虧損、借越多在急跌時越易被斷頭——以目前高度集中台積電的部位，加質押會讓風險更集中。非投資建議。</div>
   </div>
   <div class="tabpanel" id="panel4">
+  <div class="subtabs">
+    <button class="subtab active" data-fs="tsmc">台積電 2330</button>
+    <button class="subtab" data-fs="919">00919 群益高息</button>
+    <button class="subtab" data-fs="918">00918 大華高息30</button>
+  </div>
+  <div class="fsub active" id="fsub_tsmc">
   <!-- FUNDAMENTALS -->
   <div class="eyebrow" style="color:var(--gold)">基本面 · 台積電</div>
   <h1 style="font-size:22px">五年財報 → 三年股價推估</h1>
@@ -535,6 +552,46 @@
     綠＝高於現價（上檔）、紅＝低於現價；中間欄（中性本益比）以金框標示。此為 EPS×本益比 的機械式推估，非預測、非投資建議；EPS 與本益比一旦不如預期，股價雙重承壓。
   </div>
 
+  <div class="phase g"><span class="pnum g">▣</span> 相關新聞（每日更新，當天顯示、更早的可展開）</div>
+  <div id="etsmc_news" class="chartwrap" style="padding:8px 14px"></div>
+
+  </div><!-- /fsub_tsmc -->
+  <div class="fsub" id="fsub_919">
+  <div class="eyebrow" style="color:var(--gold)">基本面 · 00919 群益台灣精選高息</div>
+  <h1 style="font-size:22px">高股息 ETF 健檢</h1>
+  <div class="fhint" id="e919_meta" style="margin:-6px 0 6px"></div>
+  <div class="phase g"><span class="pnum g">★</span> 現價與折溢價</div>
+  <div class="fugrid-in">
+    <div class="field"><div class="flabel">目前股價（自動帶入）</div><input type="number" class="fnum" id="e919_px"></div>
+    <div class="field"><div class="flabel">官方淨值 NAV（手動填，會記住）</div><input type="number" class="fnum" id="e919_nav" placeholder="券商App/官網查"></div>
+  </div>
+  <div id="e919_prem" style="border-radius:14px;padding:14px 16px;margin:4px 0 8px;border:1px solid var(--line)"></div>
+  <div class="fhint">折溢價 =（市價−淨值）÷淨值。<b>溢價</b>=買得比淨值貴（追高風險）、<b>折價</b>=買得比淨值便宜。淨值每天收盤後由投信公布，可在券商 App 或官網查到當日淨值填入。</div>
+  <div class="phase g"><span class="pnum g">■</span> 前十大成份股（截至 2026/11/11，約每季/半年調整）</div>
+  <div class="chartwrap" style="padding:14px 16px"><table class="futable" id="e919_hold"></table><div class="fhint">金融為主（涵蓋五大壽險金控）＋電子，權重隨每年 5 月、12 月換股變動。</div></div>
+  <div class="phase g"><span class="pnum g">✎</span> 近期配息（參考）</div>
+  <div class="chartwrap" style="padding:14px 16px"><table class="futable" id="e919_div"></table></div>
+  <div class="phase g"><span class="pnum g">▣</span> 相關新聞（每日更新，當天顯示、更早的可展開）</div>
+  <div id="e919_news" class="chartwrap" style="padding:8px 14px"></div>
+  </div>
+  <div class="fsub" id="fsub_918">
+  <div class="eyebrow" style="color:var(--gold)">基本面 · 00918 大華優利高填息30</div>
+  <h1 style="font-size:22px">高股息 ETF 健檢</h1>
+  <div class="fhint" id="e918_meta" style="margin:-6px 0 6px"></div>
+  <div class="phase g"><span class="pnum g">★</span> 現價與折溢價</div>
+  <div class="fugrid-in">
+    <div class="field"><div class="flabel">目前股價（自動帶入）</div><input type="number" class="fnum" id="e918_px"></div>
+    <div class="field"><div class="flabel">官方淨值 NAV（手動填，會記住）</div><input type="number" class="fnum" id="e918_nav" placeholder="券商App/官網查"></div>
+  </div>
+  <div id="e918_prem" style="border-radius:14px;padding:14px 16px;margin:4px 0 8px;border:1px solid var(--line)"></div>
+  <div class="fhint">折溢價 =（市價−淨值）÷淨值。<b>溢價</b>=買得比淨值貴（追高風險）、<b>折價</b>=買得比淨值便宜。淨值每天收盤後由投信公布，可在券商 App 或官網查到當日淨值填入。</div>
+  <div class="phase g"><span class="pnum g">■</span> 前十大成份股（截至 2026/11/11，約每季/半年調整）</div>
+  <div class="chartwrap" style="padding:14px 16px"><table class="futable" id="e918_hold"></table><div class="fhint">金融奠基＋AI電子衝鋒，指數每年定期審核換股，約每季評價配息。</div></div>
+  <div class="phase g"><span class="pnum g">✎</span> 近期配息（參考）</div>
+  <div class="chartwrap" style="padding:14px 16px"><table class="futable" id="e918_div"></table></div>
+  <div class="phase g"><span class="pnum g">▣</span> 相關新聞（每日更新，當天顯示、更早的可展開）</div>
+  <div id="e918_news" class="chartwrap" style="padding:8px 14px"></div>
+  </div>
   </div>
   <div class="foot">市場快照為 2026/09/29 手動快照、需自行更新；殖利率/報酬為假設，高股息今年殖利率偏高含資本利得、非常態。所有數字僅供規劃參考，非投資建議，重大決策請諮詢專業人士。</div>
 </div>
@@ -545,7 +602,7 @@ const RATE_LABEL={0.04:"保守 · 債券/穩健",0.06:"高股息 ETF",0.08:"市�
 const LS_KEY="tsmc_planner_v2";
 function loadLS(){try{return JSON.parse(localStorage.getItem(LS_KEY))||{}}catch(e){return{}}}
 function saveLS(o){try{localStorage.setItem(LS_KEY,JSON.stringify(o))}catch(e){}}
-function persistAll(){saveLS({log:state.log,news:state.news,buys18:state.buys18,buys19:state.buys19,div:state.div,pledge:state.pledge})}
+function persistAll(){saveLS({log:state.log,news:state.news,buys18:state.buys18,buys19:state.buys19,div:state.div,pledge:state.pledge,etfnav:state.etfnav})}
 const saved=loadLS();
 const state={principal:4690000,monthly:20000,target:20000000,selRate:0.08,yield:0.06,want:100000,
   vol:0.18,seed:12345,dca:12,close:2475,cheap:2300,pricey:2700,tp:3300,
@@ -560,7 +617,7 @@ const state={principal:4690000,monthly:20000,target:20000000,selRate:0.08,yield:
     e19:{name:"00919",ex:"2026-12-16",amt:0,pay:"2027-01-15"}
   }),
   prevClose:2475,twfut:47631,us:{dow:[-0.31,0.93,-0.67],sp:[-0.02,0.51,-0.77],nas:[0.01,0.48,-0.92],sox:[-1.30,1.00,-1.61]},
-  log:saved.log||[],news:(saved.news!==undefined?saved.news:null),pledge:(saved.pledge||{})};
+  log:saved.log||[],news:(saved.news!==undefined?saved.news:null),pledge:(saved.pledge||{}),etfnav:(saved.etfnav||{}),autoNews:(saved.autoNews||null)};
 
 const fmtNT=n=>"NT$"+Math.round(n).toLocaleString("en-US");
 const fmtShort=n=>{if(n>=1e8)return(n/1e8).toFixed(2).replace(/\.00$/,"")+"億";if(n>=1e4)return Math.round(n/1e4).toLocaleString("en-US")+"萬";return Math.round(n).toLocaleString("en-US")};
@@ -699,6 +756,7 @@ function render(){
   // ----- buy tracker -----
   renderBuys();
   renderPledge();
+  renderFund();
   renderDividends();
   renderTsmcTier();
   renderVolChart();
@@ -1065,6 +1123,77 @@ document.querySelectorAll(".tab").forEach(t=>t.onclick=()=>{
 document.getElementById("rebtn").onclick=()=>{state.seed=(state.seed*1103515245+12345)>>>0;render()};
 document.getElementById("setbtn").onclick=()=>{const r=state.want*12/state.yield;state.target=Math.round(r/1e6)*1e6;document.getElementById("target").value=state.target;render();window.scrollTo({top:document.querySelector('.divider').offsetTop,behavior:"smooth"})};
 
+// ===== 基本面 ETF（00919 / 00918）=====
+const ETF={
+ "919":{name:"00919 群益台灣精選高息",idx:"臺灣指數公司特選臺灣上市上櫃精選高息指數",co:"群益投信",freq:"季配（除息月約 3/6/9/12）",pxKey:"base19",
+   hold:[["富邦金","2881",15.99],["國泰金","2882",12.97],["中信金","2891",11.47],["廣達","2382",9.52],["台新新光金","2887",8.40],["華碩","2357",5.70],["凱基金","2883",5.18],["長榮","2603",4.53],["瑞昱","2379",3.01],["聯詠","3034",2.85]],
+   divs:[["2026/09/16",1.10],["2026/06/16",1.00],["2026/03/17",0.78],["2025/12/16",0.54]]},
+ "918":{name:"00918 大華優利高填息30",idx:"臺灣指數公司特選臺灣優選股利高填息30指數",co:"大華銀投信",freq:"季配（評價月 2/5/8/11）",pxKey:"base18",
+   hold:[["台新新光金","2887",7.76],["長榮","2603",6.96],["華碩","2357",6.86],["玉山金","2884",6.41],["中信金","2891",6.28],["兆豐金","2886",5.39],["長榮航","2618",5.00],["緯穎","6669",4.95],["永豐金","2890",4.78],["第一金","2892",4.77]],
+   divs:[["2026/09/18",1.75],["2026/06/18",1.26],["2026/03/19",0.62],["2025/12/18",0.565]]}
+};
+function newsEsc(x){return (x||"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;"}[c]));}
+function renderPrem(k){
+  const px=parseFloat((document.getElementById("e"+k+"_px")||{}).value);
+  const nav=parseFloat((document.getElementById("e"+k+"_nav")||{}).value);
+  const el=document.getElementById("e"+k+"_prem"); if(!el) return;
+  if(!(px>0&&nav>0)){el.style.background="";el.innerHTML="<span style='color:var(--muted);font-size:13px'>輸入官方淨值 NAV 後，這裡顯示折溢價狀態</span>";return;}
+  const prem=(px-nav)/nav*100; let lbl,col,bg;
+  if(prem>0.5){lbl="溢價（買得比淨值貴，追高風險）";col="var(--gold)";bg="linear-gradient(160deg,#2a2413,#182430)";}
+  else if(prem<-0.5){lbl="折價（買得比淨值便宜）";col="var(--green)";bg="linear-gradient(160deg,#132a20,#182430)";}
+  else{lbl="接近淨值（合理）";col="#cbd8e4";bg="linear-gradient(160deg,#182430,#141d28)";}
+  el.style.background=bg;
+  el.innerHTML="<div style='font-size:12px;color:var(--muted)'>市價 "+px+"　·　淨值 "+nav+"</div>"+
+    "<div style='font-family:Georgia,serif;font-size:26px;font-weight:700;color:"+col+";margin:3px 0'>"+(prem>=0?"+":"")+prem.toFixed(2)+"%　<span style='font-size:15px'>"+lbl+"</span></div>";
+}
+function renderNews(k,elId){
+  const el=document.getElementById(elId); if(!el) return;
+  const feed=(state.autoNews&&state.autoNews[k])?state.autoNews[k]:[];
+  if(!feed.length){el.innerHTML="<div style='color:var(--muted);font-size:12.5px;padding:8px 2px'>排程更新後顯示新聞（每天收盤後抓取）</div>";return;}
+  const today=new Date().toISOString().slice(0,10);
+  const td=feed.filter(x=>x.d===today), old=feed.filter(x=>x.d!==today);
+  const item=x=>"<div class='newsitem'><a href='"+(x.l||"#")+"' target='_blank' rel='noopener'>"+newsEsc(x.t)+"</a><div class='newsmeta'>"+newsEsc(x.p||"")+"　"+(x.d||"")+"</div></div>";
+  let h = td.length? td.map(item).join("") : "<div style='color:var(--muted);font-size:12.5px;padding:6px 2px'>今天尚無新聞</div>";
+  if(old.length) h+="<details class='newsold'><summary>更早的新聞（"+old.length+" 則）</summary>"+old.map(item).join("")+"</details>";
+  el.innerHTML=h;
+}
+function renderFund(){
+  Object.keys(ETF).forEach(k=>{
+    const c=ETF[k];
+    const m=document.getElementById("e"+k+"_meta"); if(m)m.innerHTML="追蹤指數："+c.idx+"｜發行："+c.co+"｜"+c.freq;
+    const px=document.getElementById("e"+k+"_px"), price=state[c.pxKey];
+    if(px && price && document.activeElement!==px) px.value=price;
+    renderPrem(k);
+    const ht=document.getElementById("e"+k+"_hold");
+    if(ht){let h="<tr><th>#</th><th>股票</th><th>代號</th><th>權重</th></tr>";
+      c.hold.forEach((r,i)=>{h+="<tr><td>"+(i+1)+"</td><td style='text-align:left'>"+r[0]+"</td><td>"+r[1]+"</td><td>"+r[2].toFixed(2)+"%</td></tr>";});
+      const tot=c.hold.reduce((a,r)=>a+r[2],0);
+      h+="<tr><td></td><td style='text-align:left;color:var(--muted)'>前十大合計</td><td></td><td style='color:var(--gold)'>"+tot.toFixed(1)+"%</td></tr>";
+      ht.innerHTML=h;}
+    const dt=document.getElementById("e"+k+"_div");
+    if(dt){let h="<tr><th>除息日</th><th>每單位配息</th></tr>";
+      c.divs.forEach(r=>{h+="<tr><td style='text-align:left'>"+r[0]+"</td><td>"+r[1].toFixed(3).replace(/0$/,"")+"</td></tr>";});
+      dt.innerHTML=h;}
+    renderNews(k,"e"+k+"_news");
+  });
+  renderNews("tsmc","etsmc_news");
+}
+(function(){
+  document.querySelectorAll(".subtab").forEach(b=>b.onclick=()=>{
+    document.querySelectorAll(".subtab").forEach(x=>x.classList.remove("active"));
+    document.querySelectorAll(".fsub").forEach(x=>x.classList.remove("active"));
+    b.classList.add("active");
+    const p=document.getElementById("fsub_"+b.dataset.fs); if(p)p.classList.add("active");
+  });
+  if(!state.etfnav) state.etfnav={};
+  ["919","918"].forEach(k=>{const el=document.getElementById("e"+k+"_nav"); if(el && state.etfnav[k]!=null && state.etfnav[k]!=="") el.value=state.etfnav[k];});
+  ["919","918"].forEach(k=>{const el=document.getElementById("e"+k+"_nav"); if(!el)return;
+    el.addEventListener("input",()=>{ if(!state.etfnav)state.etfnav={}; state.etfnav[k]=el.value; if(typeof persistAll==="function")persistAll(); if(typeof renderPrem==="function")renderPrem(k); });
+  });
+  if(typeof renderFund==="function") renderFund();
+})();
+
+
 render();
 
 // ===== auto-fetch market data from data.json (same-origin, updated by GitHub Actions) =====
@@ -1085,6 +1214,7 @@ async function loadAuto(){
     if(Array.isArray(d.tsmcHistory)) state.tsmcHist=d.tsmcHistory;
     if(d.volHistory) state.volHist=d.volHistory;
     if(Array.isArray(d.mktSeries)) state.mktSeries=d.mktSeries;
+    if(d.newsFeed) state.autoNews=d.newsFeed;
     ['dow','sp','nas','sox'].forEach(k=>{
       if(Array.isArray(d[k])){
         let arr=d[k].slice(-3); while(arr.length<3)arr.unshift(0);
@@ -1142,6 +1272,7 @@ loadAuto();
     saveNow(); if(typeof renderPledge==="function") renderPledge();
     if(msg){ msg.textContent="✓ 已回預設並儲存"; clearTimeout(window._plT); window._plT=setTimeout(()=>{msg.textContent="";},2500); } };
 })();
+
 </script>
 </body>
 </html>
