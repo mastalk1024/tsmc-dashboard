@@ -1161,7 +1161,7 @@ function renderNews(k,elId){
   const el=document.getElementById(elId); if(!el) return;
   const feed=(state.autoNews&&state.autoNews[k])?state.autoNews[k]:[];
   if(!feed.length){el.innerHTML="<div style='color:var(--muted);font-size:12.5px;padding:8px 2px'>排程更新後顯示新聞（每天收盤後抓取）</div>";return;}
-  const today=new Date().toISOString().slice(0,10);
+  const today=new Date().toLocaleDateString("en-CA",{timeZone:"Asia/Taipei"});
   const td=feed.filter(x=>x.d===today), old=feed.filter(x=>x.d!==today);
   const item=x=>"<div class='newsitem'><a href='"+(x.l||"#")+"' target='_blank' rel='noopener'>"+newsEsc(x.t)+"</a><div class='newsmeta'>"+newsEsc(x.p||"")+"　"+(x.d||"")+"</div></div>";
   let h = td.length? td.map(item).join("") : "<div style='color:var(--muted);font-size:12.5px;padding:6px 2px'>今天尚無新聞</div>";

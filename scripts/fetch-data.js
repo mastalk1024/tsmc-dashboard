@@ -32,18 +32,33 @@ async function volHist(symbol, range = "2mo") {
 }
 
 // 取最近 n 個交易日的日漲跌 %
-async function news(sym) {
-  const url = `https://query1.finance.yahoo.com/v1/finance/search?q=${encodeURIComponent(sym)}&newsCount=12&quotesCount=0&lang=zh-TW&region=TW`;
+function deCdata(x) { return (x || "").replace(/<!\[CDATA\[|\]\]>/g, "").trim(); }
+function deEnt(x) {
+  return (x || "")
+    .replace(/&amp;/g, "&").replace(/&lt;/g, "<").replace(/&gt;/g, ">")
+    .replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&#(\d+);/g, (_, n) => String.fromCharCode(+n));
+}
+async function news(q) {
+  const url = `https://news.google.com/rss/search?q=${encodeURIComponent(q)}&hl=zh-TW&gl=TW&ceid=TW:zh-Hant`;
   const r = await fetch(url, { headers: { "User-Agent": "Mozilla/5.0 (compatible; tsmc-dashboard/1.0)" } });
   if (!r.ok) throw new Error("news HTTP " + r.status);
-  const j = await r.json();
-  return (j.news || []).map((n) => ({
-    t: n.title,
-    l: n.link,
-    p: n.publisher || "",
-    d: new Date((n.providerPublishTime || 0) * 1000).toLocaleDateString("en-CA", { timeZone: "Asia/Taipei" }),
-    ts: n.providerPublishTime || 0,
-  })).filter((x) => x.t && x.l);
+  const xml = await r.text();
+  const out = [];
+  const re = /<item>([\s\S]*?)<\/item>/g;
+  let m;
+  while ((m = re.exec(xml)) && out.length < 15) {
+    const blk = m[1];
+    const pick = (tag) => { const mm = blk.match(new RegExp("<" + tag + "[^>]*>([\\s\\S]*?)</" + tag + ">")); return mm ? deEnt(deCdata(mm[1])) : ""; };
+    let title = pick("title");
+    const link = pick("link");
+    const pub = pick("pubDate");
+    let src = pick("source");
+    if (!src && title.includes(" - ")) { const p = title.split(" - "); src = p.pop(); title = p.join(" - "); }
+    else if (src && title.endsWith(" - " + src)) { title = title.slice(0, -(" - " + src).length); }
+    const t0 = pub ? new Date(pub).getTime() : 0;
+    if (title && link) out.push({ t: title, l: link, p: src || "", d: t0 ? new Date(t0).toLocaleDateString("en-CA", { timeZone: "Asia/Taipei" }) : "", ts: Math.floor(t0 / 1000) || 0 });
+  }
+  return out;
 }
 
 function pctSeries(closes, n = 3) {
@@ -211,17 +226,19 @@ function buildNote(d) {
       const prev = JSON.parse(fs.readFileSync("data.json", "utf8"));
       if (prev.newsFeed) nf = prev.newsFeed;
     }
-    for (const [k, sym] of [["tsmc", "2330.TW"], ["e18", "00918.TW"], ["e19", "00919.TW"]]) {
-      const key = k === "e18" ? "918" : k === "e19" ? "919" : "tsmc";
+    const dbg = {};
+    for (const [key, q] of [["tsmc", "台積電 2330"], ["918", "大華優利高填息30 00918"], ["919", "群益台灣精選高息 00919"]]) {
       try {
-        const fresh = await news(sym);
+        const fresh = await news(q);
+        dbg[key] = fresh.length;
         const byLink = {};
         (nf[key] || []).forEach((x) => (byLink[x.l] = x));
         fresh.forEach((x) => (byLink[x.l] = x));
         nf[key] = Object.values(byLink).sort((a, b) => (b.ts || 0) - (a.ts || 0)).slice(0, 40);
-      } catch (e) {}
+      } catch (e) { dbg[key] = "ERR " + String(e); }
     }
     data.newsFeed = nf;
+    data.newsDebug = dbg;
   } catch (e) { data.newsFeedError = String(e); }
 
   const gotSomething = data.tsmc || data.twii || data.dow || data.sp || data.nas || data.sox;
