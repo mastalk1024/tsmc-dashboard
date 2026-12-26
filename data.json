@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T01:32:12.684Z",
+  "updated": "2026-12-26T12:34:16.057Z",
   "source": "Yahoo Finance",
   "tsmc": {
     "price": 2120,
@@ -125,6 +125,10 @@
     },
     {
       "d": "2026-12-25",
+      "p": 2120
+    },
+    {
+      "d": "2026-12-26",
       "p": 2120
     }
   ],
@@ -1159,6 +1163,13 @@
         "ts": 1798196954
       },
       {
+        "t": "00918 大華優利高填息30 - 走勢與討論 - 股市爆料同學會",
+        "l": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBxY1FmLWJYd2RkajhERU5nWHZkb09Ea1ZvSlBYZUFGOFd3cEYycjBzUjg3VzJUWWdQejBrcjBCOXNEaHhZY0k3b0FxOEFRMlZESXU3NXBMT1BsV2MxOFBZWnF4OFJOZHU1bEVTNVFtVTBHbEdiQ0dkLVl3?oc=5",
+        "p": "CMoney",
+        "d": "2026-12-25",
+        "ts": 1798191193
+      },
+      {
         "t": "00918 大華優利高填息30 - 高股息三雄各買1張「年領1.2萬」 這檔黑馬直接超車- 股市爆料同學會",
         "l": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1FQy0xWUJESEIyTkR0dzM1UHp5XzdWcDdHUWI4YW9DcHVnTF9rcVRJSzZIMTBhRkdzY0VYajJpUm53eUt3YjkxZDBIZXV2aTdRRGNyY3BmM20?oc=5",
         "p": "CMoney",
@@ -1416,16 +1427,44 @@
         "p": "FTNN 新聞網",
         "d": "2026-12-18",
         "ts": 1797562200
-      },
-      {
-        "t": "【即時新聞】00918最新獲達人狂敲近5千張，盤中爆量反彈還能追？",
-        "l": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQQUpqc2pJR0x4YmVxdlpJeTR3a0ViTjhUcUROaDNxZ3pWTFZDeHdXUUlhTmlKWmYyLTZrYmxZWC11Zy1IdEhldEJQdzdUd1NQMzFma2ZQbHlSOVcyVUFWNm45aE5vUU02RldxcjRPOEVjb3VHNEFkWjNHaDJZX214S2lpcE5nZVByckhpcllHYnM?oc=5",
-        "p": "CMoney投資網誌",
-        "d": "2026-12-18",
-        "ts": 1797562031
       }
     ],
     "919": [
+      {
+        "t": "0050、0056、00878都買了！股海老牛直言「同一道菜點兩盤」：這2檔重疊99.4%",
+        "l": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE12dWZDV2ZvbnBENHB0aThwNFJDX2ZteUlndnhCbWlmVkZPV3VYOEh2YmJIRkVVN2lPTHBIdE1ZTWhUeDZHclE3Y0NjOA?oc=5",
+        "p": "FTNN 新聞網",
+        "d": "2026-12-26",
+        "ts": 1798276560
+      },
+      {
+        "t": "央行示警AI缺現金，00919成分股在列｜12/26台北",
+        "l": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB4LUpTbEtOQVhlN2hVS1ZIVlNiZEI2MlVGUVpyOXFhRk9fdUdKU0ptc3lRRjFuTjFta3JJRE5pSDQ2eFZwOVBrc0s4WllUZ2FlZGwwUFpFUG4?oc=5",
+        "p": "CMoney",
+        "d": "2026-12-26",
+        "ts": 1798260305
+      },
+      {
+        "t": "受益人數最多20檔ETF一次看！存0056幾張才跟上？3大高股息主力區間曝",
+        "l": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBZa3ZyaFgtOVEtejN6V191QWtuTDJJM1hmN1d0MDhQWEVhUmRNa2t3VFdnZldQbFFObTU3M2lHWU1CeC1tMDM4bEYzSQ?oc=5",
+        "p": "三立新聞",
+        "d": "2026-12-26",
+        "ts": 1798252818
+      },
+      {
+        "t": "月領1萬元股息要存多少？0056、00878、00919本金門檻曝光",
+        "l": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5NdUxvS0Fqem9uc0VCa21rc3MxWmZSTHZ1SmEyQTJkRTk4Rk5iamgta1AwT2tET1N5RHNKUTk5eG9FVy0zOGFoaG1LWQ?oc=5",
+        "p": "FTNN 新聞網",
+        "d": "2026-12-26",
+        "ts": 1798250400
+      },
+      {
+        "t": "高股息ETF三雄年度對決　這檔含息報酬率43％打敗0050",
+        "l": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5mOHN6THAyWkRUbHZIeGFUcE0yeURGLVVqS0IzWWNIUVNWVGpSV2hKMHdIbkVTcFowa3hPdGx4NTNXaTBDUm9jN1lRX1B3ZlJyWGfSAVBBVV95cUxNdE5iaDhQUElROVJiVGkxa0E3czEzc2hRZDZYSEE4dldwenRQVmZ3WUljTEFKZ21HTmhuZExWcjc1UzM2QjJtZW0tYjIyODRwSA?oc=5",
+        "p": "ETtoday財經雲",
+        "d": "2026-12-26",
+        "ts": 1798243500
+      },
       {
         "t": "高息成績單1／高股息ETF三雄年度大比拚！這檔含息報酬率43％ 打敗0050",
         "l": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBMLTBYTF85b3lKNndDM3RBeG83dGRqNGZqdEktQ09YeG1Pc3VuMTRLSUtSZU5jWW9ORE5YQTREWkJNcjVFSy1PY3k2WlNxWHF6YjMzZGVpRGw5SEtDZnJyUEs0NnVlQQ?oc=5",
@@ -1446,6 +1485,13 @@
         "p": "CMoney",
         "d": "2026-12-25",
         "ts": 1798199308
+      },
+      {
+        "t": "小摩：00919 等四檔高股息 ETF 年底前將調整成分股 三檔個股最受惠",
+        "l": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0yRXN2ZjF3Y195dERPWDdVZklnbDBxcWkzbmo0dlFNc0twMDFYNFQ5b0U1cXZSeU1FSkY4ZFdhVXU3ZHJPcnF0UkJBN3Bxa3VNVERsV1JrMTNCQdIBX0FVX3lxTE53TUxqZ1lrc1oxbV9LTVlVQmJlM0tDMVVXRG5qbjl4U0h5WGgzTlVwYWtFQnNRY2E2VDlmTGNrc0JJOXYyUGNGNmtDTEtjeXpuOGU5S3FsN0xRU2liaEpB?oc=5",
+        "p": "經濟日報",
+        "d": "2026-12-25",
+        "ts": 1798185600
       },
       {
         "t": "00919 群益台灣精選高息- 股市最新爆料，掌握股友們對眾個股股價、技術分析、新聞的第一手... - 股市爆料同學會",
@@ -1504,8 +1550,8 @@
         "ts": 1798104097
       },
       {
-        "t": "小摩：00919 等四檔高股息 ETF 年底前將調整成分股 三檔個股最受惠",
-        "l": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0yRXN2ZjF3Y195dERPWDdVZklnbDBxcWkzbmo0dlFNc0twMDFYNFQ5b0U1cXZSeU1FSkY4ZFdhVXU3ZHJPcnF0UkJBN3Bxa3VNVERsV1JrMTNCQdIBX0FVX3lxTE53TUxqZ1lrc1oxbV9LTVlVQmJlM0tDMVVXRG5qbjl4U0h5WGgzTlVwYWtFQnNRY2E2VDlmTGNrc0JJOXYyUGNGNmtDTEtjeXpuOGU5S3FsN0xRU2liaEpB?oc=5",
+        "t": "台股 ETF 受益人續創高 00919奪人氣王、高息正二最吸睛",
+        "l": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBxYzF2Y1BEcXh0V1NOeFlUZFV3b243cUZjTm1QQXhfemlES05nMXQ1Rkdwc1Znc1JSdlpKdlYtcjQydUZlZXduSFA1T2ZvTW40Zl8waXZJNEgwd9IBX0FVX3lxTE1lLTRVNTRtS0U3MUtXTUl1MUlUMTc4eUwxTERfamJ3TzZJMnRLZHM1SS1XVW9SeWZOTmlZMUVZcTByUWtQTXhOY2NueVJvdk5NTVZ2dEhDdldRQTFsQVk0?oc=5",
         "p": "經濟日報",
         "d": "2026-12-24",
         "ts": 1798099200
@@ -1563,6 +1609,13 @@
         "t": "整理包／瑤池金母發錢了！00918、00919 創新高 00981A、00929 等 ETF 9 月配息、最後買進日一次看",
         "l": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1qNmhXc251NnZ2TzdEblhkN2F2R2tiaGo0dC1uSkVNRVotRkdCV3ctZGxIeWFtalBTeXVVMjA2NlNxajdKMDFKOWVnR2p5a21Vc1VIaGtSUXhuYkxa?oc=5",
         "p": "經濟日報",
+        "d": "2026-12-23",
+        "ts": 1798012800
+      },
+      {
+        "t": "0056、00878、00919換股大風吹！群聯去年遭00919剔除，今年卻獲00878青睞",
+        "l": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1qM1Azc1lhSWZyUVVScm05MUpJQ3duS1pndmttVHh0TkhZVTl2c0lCenE1S09IaGFrbmI0VHZrV29MZVFyTzRLdVBwS3k0bjYyZTFLVjVwcDFsV0xQOG5DcnZlU0w0U0dBbXhpQXlHaXh6M1hmOGNzUURYVVI?oc=5",
+        "p": "Smart自學網",
         "d": "2026-12-23",
         "ts": 1798012800
       },
@@ -1641,7 +1694,7 @@
         "l": "https://news.google.com/rss/articles/CBMiuwVBVV95cUxNMTR6cTQzYUtKaGhvUEx1TnA3MWxmX2ZmbTBjR1BZZVpHcDFEeVpqci1FWjNMNFN5c1ItWGVSRDRUczZjd1FEcm9jb1RmRE1WVGx5MmJIUnp5eDNBYzNvWEpRRXd0WnVFaHREdFBYRkw1VTlzR2VwSUNtWXNLbHBKRlV5SWRscnBQSEN4eWxCeGU2OU1QNWMzaHhxSTljRGpfa0REX2FMMWhJeEZSUmdheHg2a3lmMFZqOGZPYjhKSjAtb3NVemthdDB1RDNaSndfY0ZwSDcyaTgweS1mNHJhOERNT3U1Ukwxc2V1ZjFSQ0Vjc0Z0ZFlFb014d09RbEd5c0hZR1R0T3RRRG0wSXZRTVZCNk9ORWltUGpnU2RiYXg0bG4xY3dwTGNMRHdNUF96QWFKbTJCdFlWVzNFZDdhY2RKbnp5S01FeVlhS1RNX3NFZUx0cl9jOFB1Z2xTMXUtcFF1b040bFV4cU1mTlhHVXpENC1qYVVHZkpQbmV5WFUwaEQ5ckxtMWZZOTQzYnIxUEdHT19sUFkwX1J5UXQ3eVRRM1VXR29ORExlRXJLVEJPZ1pMbGpwNzNYUzh4bDZkczZaa1IxaDVHd1U4N2RqdG9OV25wZUZRRkdYbENVRVo4VXZaSVM3RWpZMEFxME55R2RsWmpGUlFram5RTXVuanRUR3NXQ0oyRWVzQlhGbWdRMkJhT3J2SXVON3FkZlJIZm4zS1ZXeThqS0o5bDVjemRha2VWYW1fX2hMVVFVVDg5OWVQb2VZS2JPYkxNaXRDakVGb19tUjNJanhrTmhlNjgtMzRXbWFGQnVIbHlSbGJKZFcyWGhKRmFDOHh5VVpWRmlibXlqbWpWcnVMSkI3QkVOVmNPUy1SSlNubDc1ZEs4Z01pWjZ1eHdtMXkwMUdSU05jVlBYLVN1ek0?oc=5",
         "p": "永豐金證券",
         "d": "2026-12-22",
-        "ts": 1797920395
+        "ts": 1797920415
       },
       {
         "t": "台股ETF受益人飆破2145萬創高！「這檔」連3週奪人氣王",
@@ -1656,58 +1709,51 @@
         "p": "BigGo 財經",
         "d": "2026-12-22",
         "ts": 1797911700
-      },
-      {
-        "t": "台股ETF受益人續創高！00919連3周奪下人氣王 高息、正二最吸睛 | 股匯投資 | 財經",
-        "l": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9aVTQ3ZVRYenRUa3RoZnpBdmYwNE1EQmtKTjh6WXZIUXdJRWZLWDZOZkIxdnhpR1B6ZFU5UktoRU1pbWVvTjVxQ0NwUS0?oc=5",
-        "p": "NOWnews今日新聞",
-        "d": "2026-12-22",
-        "ts": 1797907355
-      },
-      {
-        "t": "1表看》台股ETF一週湧入近20萬受益人！00919、00878、0056…它連3週稱霸正2同步吸人氣- 基金",
-        "l": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBuM1VxT1lFanZsZ05oS2xBZU5EN3hhOVlTVTF3QmEweTR5ZndLSDJYSXpFeUUtTWx1RUx0UEdFXzIyVHRtcmVxUGZWamZpWVRUOTVRMmk4R3pjYmpNUmhHMFprOHBib1l3Vmc?oc=5",
-        "p": "旺得富理財網",
-        "d": "2026-12-22",
-        "ts": 1797905946
-      },
-      {
-        "t": "無懼震盪台股ETF受益人續創高！ 00919奪下人氣王、高息正二吸睛",
-        "l": "https://news.google.com/rss/articles/CBMi9AJBVV95cUxNNjRZYzVISmdLTmpzaWU5VWg1T3RfNy1Yd1pvdDRDM2IzUnNLWnEtSEpVaUFHWUJ6S3FtMmRlUXFTa0tVYjNGOVlhbGJFdzNPNVd0bmZqRlU0SGZpU3l2X0pjY0ZLLTZtR1g2dVViOWVRLWFzLXdkR2l2YUZ3MkJIOWUtYnF1Z2l2NjhmaXo5d0VtWlB3Rk1ZdFQ2QWR3WmF5b0lqelA1YU9VMGdtVDNMUVcyeEpyQWp6dDQ5VE5qNV9qTlVSbEd4c2FnN1o2bXg5eDJJaHVXZjVzUG5PZlpDLXdVZWt5dEUtYTAxT0tmeThRUE9WUk4yQVBWeFlDb1Q4LU11by1Fb0JwTTlDWFc2cnM3RjdETVEyUjZtcWdieWJlYTFkLW9sM0ZBMzU3YWVoX01BUWtPM2Q2MWJfN2hTeGkzQ3EzaWs3Y18wcTFjU1RzVkszZXFqZnhjUkVESlBVUy1oblR0SHF6aV94SU9ES0hYRjM?oc=5",
-        "p": "Yahoo新聞",
-        "d": "2026-12-22",
-        "ts": 1797904485
-      },
-      {
-        "t": "台股ETF受益人續創高 00919奪人氣王、高息正二最吸睛",
-        "l": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBGM250Rm5fN3RtYjVoaGxGckRmM0RnbFBETmd3NEZNNWtTckpoeUhrR0p0cmQybFVKQjhXN1lLT3A2UTdaazNRam9SRTAzdmN4MmNB0gFYQVVfeXFMT0dtei1ybS1iakxsYzFqMW44aVhlNUJDT0tiM24wQzd6SnJDU1h6SDM1Y1dYTVhUS180M0VUVXUtYXp1MzFlaUhGeUtRQTUwWWZxby14eEQ4cw?oc=5",
-        "p": "UDN",
-        "d": "2026-12-22",
-        "ts": 1797903839
-      },
-      {
-        "t": "「正2教」大軍也搶進！20檔台股ETF受益人創高「0050、0056全上榜」 這檔連3周奪人氣王",
-        "l": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB2THZpVE1NTHFJbmh0eVIxMFN2QWhEVEVWS2J5RG8zaVhzRlQzRmY4Mkl1Y1pudVhDOWtfdFk1TWdLM1dFYTZwck1DWQ?oc=5",
-        "p": "FTNN 新聞網",
-        "d": "2026-12-22",
-        "ts": 1797903600
-      },
-      {
-        "t": "台股ETF受益人週增19萬！20檔創高 00919連3週奪人氣王",
-        "l": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPQVJYVVVOVThBTFZWQzBOVjFCNzRHS2czdldzWkJYQ0w5UVRLVjBLQ1pRSHZfWFk1alhjVC1zdVljOW9nR1dkMG9GUmNoUWI3WldoOUpJUHJqeU01NGhPalk3QmtLc0sxTFRSbmtVdWIyX1U5TVctNXhheHo5cWNaamRn?oc=5",
-        "p": "壹蘋新聞網",
-        "d": "2026-12-22",
-        "ts": 1797903540
-      },
-      {
-        "t": "無懼震盪台股ETF受益人續創高！ 00919奪下人氣王、高息正二吸睛| 財經焦點",
-        "l": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9uTkFURnc1ZjlidHV6aC13dXpYdmptYVU1V19WU1RwUXhlc09heExtOWhwd3RfTVBEUWtZVUl3bzllU1pmT0dHbU90Zk10NXlvNW42RGNEMGlVeGVK?oc=5",
-        "p": "太報 TaiSounds",
-        "d": "2026-12-22",
-        "ts": 1797903169
       }
     ],
     "tsmc": [
+      {
+        "t": "台積電產能利用率傳逼近97%，預計明年第一季先進製程調漲價格-財經焦點情報站",
+        "l": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOaElBUzI5dVlTZEpGdFJjYzBwSmdWYWs0bVkwa2czLTlLd0RiQ2N3c3lUdmpoYlJqd202VkRmZ1hqUzA2UTZGeV9UT2dwOGVBOXZ2eFlxTDV2eTllbkRveC0tZl92UEMtTVotZ215VUZvQl81TlItbHMwRFNhSUxwRkFn?oc=5",
+        "p": "CMoney投資網誌",
+        "d": "2026-12-26",
+        "ts": 1798277821
+      },
+      {
+        "t": "台積電從2590元重摔明年還會漲？陳重銘點破2利多 看「1指標」喊衝「3字頭」",
+        "l": "https://news.google.com/rss/articles/CBMiiANBVV95cUxOaEltUHZUcjZBbHZ3YkxUZF9XMVhuOWU2UXNObk5ySUxFVV9ZeEpNZEJZRGRpVktoeFZ0Q1c2ZVhxY3N6WUlVV0MxN3dxTEhNQ1IwTU56b1BRLWZkNmpPNWpBemZlY2lvLTh3clhYQ0hDMkFob252VDRaMnRxUzZVeXNibWdQOUR0UE5OSENYaDZsZHM2Wm5uMEVTVHA5SW1ianRqajVOenlvRnJjdWdVVk9xVTQ5djVNczNWZ3kzdmlVX2pReXNNTFJCS2lqdS0wbnhNLU5xakVxVDNodGZaYUlQTjAwMWczQTlkZ3NQamE1Tmw3ZXVwTVl0SUx4c29FRDdsNTlRMDZTWmdZUlo1bzVZWEZ1ZVM2WGdOMmg1UWtJaDhnVlRVYzhQMFpRblFmQ0FwNzVwY1dXYW9JaTE3N005c0NUa0lwSEh4U0FTSjNILWFEaURlRFd2SlpfRmtlbmpCMDBMR1dwM3hiSFVsazZyNjFGRXdhXzFwMkRZMFJPbGphLXIteg?oc=5",
+        "p": "Yahoo股市",
+        "d": "2026-12-26",
+        "ts": 1798277520
+      },
+      {
+        "t": "佔滿97%產能？　台積電傳漲價5至10% | 財經 | CTWANT",
+        "l": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5XeHg2TEtBMVY1NjdNZHlBMnJhSEdOZDdDM3I2ZmRIMnBwMWx6UjlxX0hBYU53MUxzOGhRaU9oY3BCbWJlRHU2RjMtLTJVY0XSAVRBVV95cUxQRS1rSm84LU1xejZsNGxCMGlJaW9IczcwdktCWWNObnUxblpYOE9WNjNWdXIxdlMtWC1HRUY2QWtHcGpmaUhFTVZkMVhpWlZJNUtwUl8?oc=5",
+        "p": "CTWANT",
+        "d": "2026-12-26",
+        "ts": 1798271487
+      },
+      {
+        "t": "2330 台積電 - 揮別黃仁勳換辛曉琪！專家揭台股「三大籌碼訊號」與「12 字選股心法」 - 股市爆料同學會",
+        "l": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9GZXlDR3hrUTB2aEtzanlhWUJVZGg2a2ZYTHpOOU1OOEJaR3c4UHBrSU51ckltV1pnaC1QdjNkUUU1cXpyVjRQRHVPLXBJbHNmSzNzOFk2elA?oc=5",
+        "p": "CMoney",
+        "d": "2026-12-26",
+        "ts": 1798270896
+      },
+      {
+        "t": "方舟投資12月買進台積電ADR近2000萬美元-財經焦點情報站",
+        "l": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPbS1MZ2hYUVNYUk5DY1pQMGhKT2Vhc25jdEVBTUswRXJndkh1LWxIYllKQlExMkhPbnZiRU5SdWJWcS14RVh3Z3JlVjg4ZjZsSFNLeXFTMFBfZEw5Zy1hNkxIMUs5M0F3SENsQXBzdnZ6MEUtVGotbURDMUpMaUZpOGt3?oc=5",
+        "p": "CMoney投資網誌",
+        "d": "2026-12-26",
+        "ts": 1798254446
+      },
+      {
+        "t": "跟著台積電吃香喝辣！「這大廠」前三季EPS賺60.42元 訂單能見度衝2029",
+        "l": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE14ejlpNzhJT1VnNFBQMm1Ub2FhODJ2d3pERnJoUzJIcURPZ0VhX1lFMUFKS0dDM0xGVjdWTEtFV0lxalM1amtFYTVDQQ?oc=5",
+        "p": "三立新聞",
+        "d": "2026-12-26",
+        "ts": 1798250796
+      },
       {
         "t": "【即時新聞】台積電迎AI兆美元營收轉換期，法人看好搶食龐大商機",
         "l": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNUmtsLWlneklwdjhySW8wQWJqYjZqU2M5MUQtVXp4MmlVTExZZDJkTHZLdDFfU0prdDdyY0JZbjJjWThONW1YeHJrWjR1c0RZTy1KcnpqOU1Qa0hPUXIxRUc4VWRwaUNKd1BzUFh1bnplN2xZTHV3UTQzNnAyRFAzZHVXLURzZHRnTWtsYllSaVM?oc=5",
@@ -1814,6 +1860,13 @@
         "ts": 1798136618
       },
       {
+        "t": "【零股排行榜】 盤中零股成交量TOP 20｜0050 元大台灣50、00406A 主動中信台灣收益、2330 台積電、0056 元大高股息、00631L 元大台灣50正2 (1224)｜豐雲學堂2026 年 12 月",
+        "l": "https://news.google.com/rss/articles/CBMihwVBVV95cUxPSUVVaUhLWDFKVko0VVlDUFgxOFdIb3ZDd3dGbDZCWTFrLXFGc2l4b3VpaVJtLTN3T1dzVHY0dWVleno4cWRFYWNGWXVKb2VZb2xzT2xEWmpZUFFGa3NJblhNMUlCLTZaeVJnT052VXhkR1VlQ3FJd2I1R0E2d2dGa0FaZGlNSnh2aU1OenZvdHN1MXBkN002R0tDaFhzcDFtallkSVRLUEg0MkctU0VmeGtkNXdybjRKTVIxVER1ZEVrZ1ZxV1NGVHhlcmdCVGhJRnhWWTR6ZmV3aTR2U25zSk9DcllTeTQ3bVk2VnNFZHNnWmtOSms2dGNMU1ZuRndhTlZyZHN3STdjbUJObHJfNEp0UGFLVVBQTHRfVm1mLXFSYVF2cXBzM21rbHVCcFIxbXBlOE9NQ0xpbkcwSzlFd3FzXzlzRDd1YU1PT2VWd2I1d0dRSXBYVjVsdk1YZjAyQlNULV8xaVBCN0lJTVA3OGZZTUc1RlNtcUV0TDVzUmU0UTFpeUowU2lTMGJwaHRFc0doQnhScU5qV24xb1dPUTJ6TWFRY2FLWTRNNXZ3MG5weGRkcUJVbng2N29yREdqbGRnODNIY2wyaElFY2ppTkRYOHhZdVBuR2xTbkYwMmQ4eC01NVI5UkdPaTdzbGlfeWdraUFtZG1fY1k4M3lseEVUMUNDUlNSTE1VbjZlQ1Z5czBFM2g0UGdkY2huakVlVTViRFpjWENTZlBrd3VmUHlubHNEYWRFZXlRMEdDZFBxVUdIazJDY2tzWGpwSTdLaEJwMUFxNF9PNm1GQmozVDZmZmt1WlB2UlZkblJ1WndTS2s5OXNwV1g1bGI4RHBIX0kxSWRIMA?oc=5",
+        "p": "永豐金證券",
+        "d": "2026-12-25",
+        "ts": 1798136183
+      },
+      {
         "t": "【即時新聞】台積電AI效應吸納市場資金！帶動台股市值暴增逾30兆元",
         "l": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQbEdmMGFJYlc1bWphMXIyM2VpQ08wMnEzck84UnZIcWRwYldBUjRqdUhXQUdUaTBhNTl3S1laUmdqZ2kzdS1xaHpYUGoxdWNlelV4VDJ4aU55RUp4ZUgzNVlDaGxtUWF2aWdzSHAzTV9NQkJRdHJWSlFqbWY1bEl2RExIVVJoMVIwNnhVQlpZUGI?oc=5",
         "p": "CMoney投資網誌",
@@ -1861,13 +1914,6 @@
         "p": "ETtoday財經雲",
         "d": "2026-12-24",
         "ts": 1798097220
-      },
-      {
-        "t": "【零股排行榜】 盤中零股成交量TOP 20｜0050 元大台灣50、00406A 主動中信台灣收益、2330 台積電、0056 元大高股息、00631L 元大台灣50正2 (1224)｜豐雲學堂2026 年 12 月",
-        "l": "https://news.google.com/rss/articles/CBMihwVBVV95cUxPSUVVaUhLWDFKVko0VVlDUFgxOFdIb3ZDd3dGbDZCWTFrLXFGc2l4b3VpaVJtLTN3T1dzVHY0dWVleno4cWRFYWNGWXVKb2VZb2xzT2xEWmpZUFFGa3NJblhNMUlCLTZaeVJnT052VXhkR1VlQ3FJd2I1R0E2d2dGa0FaZGlNSnh2aU1OenZvdHN1MXBkN002R0tDaFhzcDFtallkSVRLUEg0MkctU0VmeGtkNXdybjRKTVIxVER1ZEVrZ1ZxV1NGVHhlcmdCVGhJRnhWWTR6ZmV3aTR2U25zSk9DcllTeTQ3bVk2VnNFZHNnWmtOSms2dGNMU1ZuRndhTlZyZHN3STdjbUJObHJfNEp0UGFLVVBQTHRfVm1mLXFSYVF2cXBzM21rbHVCcFIxbXBlOE9NQ0xpbkcwSzlFd3FzXzlzRDd1YU1PT2VWd2I1d0dRSXBYVjVsdk1YZjAyQlNULV8xaVBCN0lJTVA3OGZZTUc1RlNtcUV0TDVzUmU0UTFpeUowU2lTMGJwaHRFc0doQnhScU5qV24xb1dPUTJ6TWFRY2FLWTRNNXZ3MG5weGRkcUJVbng2N29yREdqbGRnODNIY2wyaElFY2ppTkRYOHhZdVBuR2xTbkYwMmQ4eC01NVI5UkdPaTdzbGlfeWdraUFtZG1fY1k4M3lseEVUMUNDUlNSTE1VbjZlQ1Z5czBFM2g0UGdkY2huakVlVTViRFpjWENTZlBrd3VmUHlubHNEYWRFZXlRMEdDZFBxVUdIazJDY2tzWGpwSTdLaEJwMUFxNF9PNm1GQmozVDZmZmt1WlB2UlZkblJ1WndTS2s5OXNwV1g1bGI4RHBIX0kxSWRIMA?oc=5",
-        "p": "永豐金證券",
-        "d": "2026-12-24",
-        "ts": 1798093525
       },
       {
         "t": "台股勁揚768點重返38K！台達電飆4.55%歸隊千金俱樂部 台積電、鴻海、日月光齊漲逾2%",
@@ -1945,48 +1991,6 @@
         "p": "CMoney投資網誌",
         "d": "2026-12-23",
         "ts": 1798027652
-      },
-      {
-        "t": "2330 台積電 - 台積電2董事抄底！共砸2640萬加碼ADR 外媒曝AI怕過頭- 股市爆料同學會",
-        "l": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE11aEpjTXA0aDY2cXFQemJmLVpjbGp3RG8waWt3bTVUV1B3MnU3Mmg1MmQ0c1dGTjlyVE40V3pXcWctcEtQT0g3dTBLQ3I3b3BDY1NMWlpuQng?oc=5",
-        "p": "CMoney",
-        "d": "2026-12-23",
-        "ts": 1798019781
-      },
-      {
-        "t": "台積電發行69億元綠債 用於綠建築支出",
-        "l": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4wMDRFUHpqLTY5ZmxYeEhvREctRE9UOTBadmJheGtmcHdXVUZyUW5td3B3djVjRVN5cG95NXRUcF9Qd0pvSXNjaWRteEpDZTM3RGFvbU5fRGlmdWZYV3FV0gFkQVVfeXFMTktTMW9aNTBWYXNicWdQd3o2eWxKa3NwQmlHdjByN0hKTEZCcUJBX3RsQjRFNm45dlR5dnFwWWt6M25zMW0xQlV1ejFMMGpXQTNfTVFINUVRV0VDak5nSmZISHpYZg?oc=5",
-        "p": "自由財經",
-        "d": "2026-12-23",
-        "ts": 1798016434
-      },
-      {
-        "t": "2330 台積電 - 出口暴衝47.4%！台美ART MOU助攻葉俊顯證實：AI紅利已外溢電機與化學品- 股市爆料同學會",
-        "l": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBmZGpLMU4tMHVGWHo2OHdtMGRYWmZiTElVd21oRTB4Y2I0T3FaYmdzWE5hc1YxWTFqNE9XUjN5UHpHNEhMaWlRNFFkNzlWMFJtOHM0cW5oLWE?oc=5",
-        "p": "CMoney",
-        "d": "2026-12-23",
-        "ts": 1798011626
-      },
-      {
-        "t": "台積電2董事抄底！共砸2640萬加碼ADR　外媒曝AI怕過頭",
-        "l": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBCOUwwZndVT3huNzNpWmRBcFowRjFIQUpRVXVFUDlYQnFhUkdlcERUaDlndnoyb1VwMG9fNndodHJkaWtOaFJON2h1VHp5MnQyZ3fSAVBBVV95cUxPYkl6ZmVEWWN6VVBSN0xwaUJUeW5XTmNsSmVMdlZ4b0s4b0M0eTFXUzMwVThiSml6eFhWcTA4UEt2THozTlpKb0JkVERKYXdFOA?oc=5",
-        "p": "ETtoday財經雲",
-        "d": "2026-12-23",
-        "ts": 1798010940
-      },
-      {
-        "t": "台股重挫1396點失守38K！台達電退出千金俱樂部 台積電大跌80元、聯發科、日月光挫半根",
-        "l": "https://news.google.com/rss/articles/CBMi7ANBVV95cUxQcTFlLV80c3lER19aRTBoTDBqeEI2S0NHb1puU1dBVEhhOGJaendMSklwaVB5WUFaMmQ4TUVhRHhVNmRENVBaNFg0OUR3cVI0VjNZNWhNWmZlNXdGa2pDeDJzdmVselRVTXhaWGlhRkRJN3VEc2lrbnZudlF6bzhpb3EzUjBERGxCbnhaT1JxX3BBYVY5emlkMExaWllCMnFiWFBNOFpEanlEeE5FSTlGVnhDUVQtTm9tLWVlVDJGMF9IODdiOVdCallMVmVENTlCWDVJSEp2cjdmeWNyX3FMbE02d19oZVdNdWdlMUg2dkVvMTJkN05MUVhVZThSMml5SzJTQ2pkeVVLMklvVjFXZExya0xUWmo3aE1acGpGYUNmbktCd25UZzlRWkJzQnBXZXRQVDdzcHpWRUhLenpPY1NNNFlVbHFvQ0VldDY0THh5WXBScF94N29tNHczakV4bW5zbnpQREFMOXJoRzNXTXlKT2o1X0lvVmR1OXE2dWw5MGt1WDJoZUQ2d2x4Sl9XUlNTNDVsRnFYOUtaT0ZPRTZpLXllbk1OV1BocHFqOFRPX3d3Wk55WGEzVHhKejI3MDRpZjRjdm9OZEtkcTF3NVhwNGl4a252eVBiVUJwWmhwR0FPRVJoRDZrd0o?oc=5",
-        "p": "Yahoo股市",
-        "d": "2026-12-23",
-        "ts": 1798005177
-      },
-      {
-        "t": "2330 台積電 - 昨天跌融資增，今天大跌如果又融資增加不就死了...是擁擠交易... - 股市爆料同學會",
-        "l": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1uS0podm1yemE3eU9yYUxDajcwQnBfZUY0NjBnN1poRFBZSXFzdVV1UXZQdi1JTi10VHRqQ0xhei1ZM1FLcU1qVU1XUDU2TGpGRGlSenF6MnA?oc=5",
-        "p": "CMoney",
-        "d": "2026-12-23",
-        "ts": 1798000244
       }
     ]
   },
