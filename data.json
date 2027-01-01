@@ -1,31 +1,31 @@
 {
-  "updated": "2026-12-31T13:59:10.111Z",
+  "updated": "2027-01-01T02:01:35.429Z",
   "source": "Yahoo Finance",
   "tsmc": {
     "price": 2150,
     "prevClose": 2090
   },
   "twii": 38835,
-  "twiiChg": -0.62,
+  "twiiChg": 0.78,
   "dow": [
-    -0.11,
     -0.05,
-    -0.98
+    -0.98,
+    -0.88
   ],
   "sp": [
-    -0.16,
     -0.34,
-    -0.84
+    -0.84,
+    -0.9
   ],
   "nas": [
-    -0.38,
     -0.61,
-    -0.83
+    -0.83,
+    -0.96
   ],
   "sox": [
-    0.84,
     -1.94,
-    -1.49
+    -1.49,
+    -1.6
   ],
   "etf18": {
     "price": 28.18
@@ -33,7 +33,7 @@
   "etf19": {
     "price": 26.2
   },
-  "note": "美股同步收黑，費半-1.49%（半導體轉弱，留意台積電/AI 供應鏈壓力）。台積電收 2150（+2.87%）。加權指數 38835（-0.62%）。外部氛圍偏弱，仍以個人設定的價位區間為主要進出依據。",
+  "note": "美股同步收黑，費半-1.6%（半導體轉弱，留意台積電/AI 供應鏈壓力）。台積電收 2150（+2.87%）。加權指數 38835（+0.78%）。外部氛圍偏弱，仍以個人設定的價位區間為主要進出依據。",
   "tsmcHistory": [
     {
       "d": "2026-10-01",
@@ -308,7 +308,7 @@
       },
       {
         "d": "2026-12-31",
-        "v": 17681
+        "v": 17108
       }
     ],
     "e18": [
@@ -1165,6 +1165,20 @@
   "newsFeed": {
     "918": [
       {
+        "t": "高股息ETF全年配息總盤點！00918投入100萬試算月均領逾1.5萬元，0056首季預估再配1.72元！",
+        "l": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9PMjhXS0ZlM2FVSVlkZG14UXVnSG13NWRUbDNpaVo2M2NBbmNBeW5KVHplaGRycFJId0M1SjdkNnZFRFlZRjZveWRBRXg?oc=5",
+        "p": "JUKSY 街星",
+        "d": "2027-01-01",
+        "ts": 1798759371
+      },
+      {
+        "t": "43萬股東注意！00918成分股大換血「13進13出」 聯電、創見、群聯強勢入場",
+        "l": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxPNERiT05QRVFkWU9Fa3Zvc2Z6UzA0XzExcVhPS1dpNjdocjdJQ0VjRmdtbFpkT2JDaGhFMUVXLWRjb1BVRkxUR09DNDcwd0hkaWdqYmpGZjZJc1ZoZlVUVmhPU1VQNk1CSUhuZ2dVSWRIQUZTUDJUZlRXd1hJQkkxT1RuWExwQWhOblJKN0dxU3VXTjZya1VrVENMOWV3b3dGRlZWSzNpcldBTFBhYjNGa2pUck84YUdobTFONlNVRlNtVHZFaTAzcFJiNzNkamk5Y3JjUnRaSFNMUV8wUGl1VEV2UFZ0ZGFoeDlGU1J5dVh6czhHOEdVYW9lVDNKMDV0SlZxMnlsbDFQZE1ldWl0NjVkREJZZlNzQVlaZ3prdTFTSFNWWmg5RXJrVk43MGJkbGhiY0h3NDRrMGM?oc=5",
+        "p": "Yahoo股市",
+        "d": "2027-01-01",
+        "ts": 1798758000
+      },
+      {
         "t": "大華優利高填息30增刪13檔成分股盤後生效，新增聯電與富邦金等標的-財經焦點情報站",
         "l": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQcXNRZHhCeGk0VmJCUHJvQ1Z1d0FEYTBPMkNrbjh5b1BPamRObTVDMy03MmwxNDB0Y05wU2pBSXhrWmNzXzdnZnh1WER5TUdoR2ZlaWE2d1V2aE12T01vRmI3bTdPODVzYklOejdSUExwcElZdDUxNWJNWnNfVC1lNlJn?oc=5",
         "p": "CMoney投資網誌",
@@ -1191,6 +1205,20 @@
         "p": "鉅亨網",
         "d": "2026-12-31",
         "ts": 1798714485
+      },
+      {
+        "t": "00918換股13進13出！聯電、群聯入列 半導體與廠務工程股成布局重心",
+        "l": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9TZmE3VEljM1kza2QzLXQxdUpBVWp2djZGZXUwdzJ3THlIbktJT2VzbGFsUEtpTVpwemF1RFBOUkVtelVZb3pCVzlKWkMyMDV6UWFTOE1QbWxDd0lRVkhOckpsZGw?oc=5",
+        "p": "TradingView",
+        "d": "2026-12-31",
+        "ts": 1798714485
+      },
+      {
+        "t": "00918換股名單出爐！「13進13出」踢掉5檔金融",
+        "l": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1ucjltckxvNXI3ZVN6aWlRd2IyNm12dW55QzlaOThQLVhCZkRuV292WnZMQTdJSnktbDhFLWJjVWNkU1hhQXViLTlrdw?oc=5",
+        "p": "三立新聞",
+        "d": "2026-12-31",
+        "ts": 1798713348
       },
       {
         "t": "00918大換股！「13進13出」踢掉5檔金融",
@@ -1224,6 +1252,13 @@
         "t": "00918換股名單出列！增持電子股 AI與半導體成布局重心",
         "l": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1MMWpZZDdCRzhocFBaRnlWejBPeDJYdlltQmpma0phSkFYMmY4VG1udFRYOG1Yd3NaWWp5Zno3enhGdXRBYU0zVUJnUEpPdzJEZDZpeEl2YUg?oc=5",
         "p": "自由時報",
+        "d": "2026-12-31",
+        "ts": 1798709671
+      },
+      {
+        "t": "00918換股名單出列！增持電子股 AI與半導體成布局重心",
+        "l": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE04d2RYdFRMNGI1a01RblJDbGlaQkwyTkJLMlFKYl95Q2V5Q05sVXp3cU9ibDBrQ2dfcU96akI5UUh1RHJpTnNjemFQVndrMlpHekM0TGRQZzBNazFGZV9B0gFkQVVfeXFMTXUzZkRaX2ZoS1MxUy1vLW5ZM0daRTUzZVV3cVdmbGg2RHI5SHZCc1MtY2JGOWRzRENVaUtnYlZpWHNVLVhUbnppc3g3b21zMll0T1hTNVM1Q2xWT0dvXy1lUW16aA?oc=5",
+        "p": "自由財經",
         "d": "2026-12-31",
         "ts": 1798709671
       },
@@ -1408,41 +1443,6 @@
         "p": "Newtalk新聞",
         "d": "2026-12-24",
         "ts": 1798105037
-      },
-      {
-        "t": "投100萬買ETF每月能領多少股息？達人曝「這檔」1.2萬居冠 0050僅1532元墊底",
-        "l": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE4xODI1aExzNlRGTjJMMXFjal9IUGY2elR5TmM5a2Ytb3FUOGJQRnYyd2xCMy1HUWlOd0FIY1Zhb2NkM3pNblhMaVBsWQ?oc=5",
-        "p": "FTNN 新聞網",
-        "d": "2026-12-24",
-        "ts": 1798091700
-      },
-      {
-        "t": "2027台股AI長線需求不變！00918布局廣達與金控：紀律配置迎反彈| 存股族愛ETF | 股市",
-        "l": "https://news.google.com/rss/articles/CBMid0FVX3lxTE94MnJxTE5BZ19WUE1ocHZxNnJPdEdzVG43eExlVkxvWmFQbHlmMGpoVzQxNVd4VWJOS0otV1B0UGFxWEZab1RMN1gtb1pEQnN6ZmUyeXFvMkt5eDhNRkp2SjFXNmVPdWhRZDJVMDdaU0FBQ3ZYaDVF?oc=5",
-        "p": "UDN",
-        "d": "2026-12-24",
-        "ts": 1798088386
-      },
-      {
-        "t": "2027台股AI長線需求不變！00918布局廣達與金控：紀律配置迎反彈| 存股族愛ETF | 股市",
-        "l": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5XYTV1Q0pvaWZNbXJoYndlaDR4SGliV2dRWGFzMF8tUnBobENrRDJNU2RSdEhQSWYwbi1QUkNrMEJLZDZycUtDbEt3MVBSRXljLTM0?oc=5",
-        "p": "udn",
-        "d": "2026-12-24",
-        "ts": 1798088386
-      },
-      {
-        "t": "《大華優利高填息30》12/23 誰在倒貨？【元大】賣超 6,328 張居冠",
-        "l": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1YRE1YSF9FbGctRE1HRTBWYXRGSGFnemZsdTNWcHAtWmxrSlRJVk1zVlRCSkxIZ2o1OUEya1YzN09zbGxyenBrSzF0bFJxQUFxMnJsdUg1RzU?oc=5",
-        "p": "CMoney",
-        "d": "2026-12-24",
-        "ts": 1798063255
-      },
-      {
-        "t": "大華銀投信看好2027 00918攻守兼備",
-        "l": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1jNE1wWmxUczFiMXZLUlpzRmpSWmFBcTg3aXUwYTJFaklqVjBKbFB0dGt1Q1RPVks2UFY5WmpCY2UyNU9YQWM3MmZPT0pEZmp6V0w3RDJuY1haNVNGWWZ5QkhQQXBTdUUtRF8w?oc=5",
-        "p": "中時新聞網",
-        "d": "2026-12-24",
-        "ts": 1798056600
       }
     ],
     "919": [
@@ -1461,7 +1461,7 @@
         "ts": 1798717379
       },
       {
-        "t": "小編下班聊點錢》0056、00878、00919...高息3兄弟1表比 2026配息最豪竟不推？內行精算這檔多賺8萬8",
+        "t": "小編下班聊點錢》0056、00878、00919...高息3兄弟1表比2026配息最豪竟不推？內行精算這檔多賺8萬8 - 基金",
         "l": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9xZ2tuT1U4dXVyZVpQaEZISEpaM3E0S183dTdmWExzZFZxeFRpRTREajlMVmJHODlGRklyUWpqQy1RQm1rTGFpN24yZFNHYUVIWDU3dzFPVFhsVEFlZXdkcDBCc2lHa1dXNFE?oc=5",
         "p": "旺得富理財網",
         "d": "2026-12-31",
@@ -1498,7 +1498,7 @@
       {
         "t": "台股封關高股息績效出爐！00961黑馬含息報酬46.29% 超車老將00919、00878 | 存股族愛ETF | 股市",
         "l": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5kY3ZtcGdHX1NpQ2VFTEZHLWRIcGYta3ZhMXNjaFZGY2lEUl9xemZNeUFnOUhQUWZQVXNBMnc4UEMxS2JyN21UcU8wMVFRZVNLWEhV?oc=5",
-        "p": "udn",
+        "p": "UDN",
         "d": "2026-12-31",
         "ts": 1798698893
       },
@@ -1536,6 +1536,13 @@
         "p": "中華新聞雲／中華日報",
         "d": "2026-12-30",
         "ts": 1798622067
+      },
+      {
+        "t": "小摩：00919 等四檔高股息 ETF 年底前將調整成分股 三檔個股最受惠",
+        "l": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0yRXN2ZjF3Y195dERPWDdVZklnbDBxcWkzbmo0dlFNc0twMDFYNFQ5b0U1cXZSeU1FSkY4ZFdhVXU3ZHJPcnF0UkJBN3Bxa3VNVERsV1JrMTNCQdIBX0FVX3lxTE53TUxqZ1lrc1oxbV9LTVlVQmJlM0tDMVVXRG5qbjl4U0h5WGgzTlVwYWtFQnNRY2E2VDlmTGNrc0JJOXYyUGNGNmtDTEtjeXpuOGU5S3FsN0xRU2liaEpB?oc=5",
+        "p": "經濟日報",
+        "d": "2026-12-30",
+        "ts": 1798617600
       },
       {
         "t": "0056、00878、00919明年有戲？陳唯泰揭2027年ETF布局方向：股價跌3成反成優勢- 基金",
@@ -1627,13 +1634,6 @@
         "p": "ETtoday財經雲",
         "d": "2026-12-29",
         "ts": 1798531980
-      },
-      {
-        "t": "小摩：00919 等四檔高股息 ETF 年底前將調整成分股 三檔個股最受惠",
-        "l": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0yRXN2ZjF3Y195dERPWDdVZklnbDBxcWkzbmo0dlFNc0twMDFYNFQ5b0U1cXZSeU1FSkY4ZFdhVXU3ZHJPcnF0UkJBN3Bxa3VNVERsV1JrMTNCQdIBX0FVX3lxTE53TUxqZ1lrc1oxbV9LTVlVQmJlM0tDMVVXRG5qbjl4U0h5WGgzTlVwYWtFQnNRY2E2VDlmTGNrc0JJOXYyUGNGNmtDTEtjeXpuOGU5S3FsN0xRU2liaEpB?oc=5",
-        "p": "經濟日報",
-        "d": "2026-12-29",
-        "ts": 1798531200
       },
       {
         "t": "整理包／瑤池金母發錢了！00918、00919 創新高 00981A、00929 等 ETF 9 月配息、最後買進日一次看",
@@ -2013,6 +2013,6 @@
   "newsDebug": {
     "918": 15,
     "919": 15,
-    "tsmc": 15
+    "tsmc": "ERR Error: news HTTP 429"
   }
 }
